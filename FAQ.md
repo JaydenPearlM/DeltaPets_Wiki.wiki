@@ -2,32 +2,32 @@
 
 ## What is DeltaPets?
 
-DeltaPets is a browser game where players hatch, raise, care for, and train pets.
+DeltaPets is a browser game where players hatch and raise creatures called Kith, care for them, build teams, develop their abilities, and explore Aliune.
 
-## Is DeltaPets finished?
+## What stage of development is the game in?
 
-No. DeltaPets is currently in closed alpha testing.
+DeltaPets is in Closed Alpha and is being stabilized for Open Alpha.
 
-## What is closed alpha?
+## When will Open Alpha begin?
 
-Closed alpha is an early testing period with selected testers.
+Open Alpha does not currently have a fixed release date. Check the official Discord for announcements rather than relying on unofficial estimates.
 
-## What should I test first?
+## Where should a new player begin?
 
-Start with account creation, the intro, the first egg, the Hatchery, the Pet page, and care actions.
+Start in Discord `#getting-started`, then read [Getting Started](Getting-Started).
 
-## What do I do if something breaks?
+## Where are current testing instructions?
 
-Report it using the [Bug Report Template](Bug-Report-Template).
+Active Alpha testers should use Discord `#closed-alpha-testing` and read [Alpha Testing](Alpha-Testing).
+
+## How do I report a bug?
+
+Use the [official DeltaPets bug report form](https://forms.gle/Ha4JZsUPfacJsU8u8). Reports are tracked internally in Trello. Discord is for discussion and coordination, not the main bug-tracking system.
 
 ## Can I edit the wiki?
 
-Only trusted testers with permission may edit the wiki.
+Only people with permission should edit it. Read [Wiki Editing Rules](Wiki-Editing-Rules) before making changes.
 
-## Can I share spoilers?
+## Where can I learn DeltaPets terms?
 
-Do not share spoilers unless the page allows it.
-
-## Will tester rewards be added?
-
-Tester rewards are planned, but the reward system is not finished yet.
+See [Terminology](Terminology).

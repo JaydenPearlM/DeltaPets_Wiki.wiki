@@ -1,41 +1,20 @@
 # Care
 
-Care helps keep pets healthy and happy.
+Care is one of the main ways players interact with their Kith. The available care actions and current care values are shown on the Kith page.
 
-Care is one of the main ways players interact with pets.
-
-## Care Needs
-
-A pet may have care needs such as:
-
-- Hunger
-- Clean
-- Mood
-- Rest
-- Comfort
-- Energy
-
-## Care Actions
-
-Care actions may include:
+Care actions can include:
 
 - Feed
 - Clean
 - Play
 - Pet
 
-## Why Care Matters
+Use the current values and messages shown in the game to understand what a Kith needs.
 
-Care may affect how a pet feels, behaves, grows, or bonds with the player.
+## Bond
 
-More care systems may be added over time.
+Bond represents the relationship between a player and their Kith. Care and other interactions can contribute to that relationship. The current Bond display is the source of truth for a Kith's Bond value.
 
-## What to Report
+The wiki does not assume unconfirmed bonuses, penalties, evolution paths, or battle effects based on Bond.
 
-Report if:
-
-- A care button does not work
-- Care values do not change
-- A care value becomes blank
-- A care value becomes a strange number
-- The page does not update after care
+If a care action does nothing, a value becomes blank or invalid, or care and Bond information fails to update, follow [Bug Reporting](Bug-Reporting).

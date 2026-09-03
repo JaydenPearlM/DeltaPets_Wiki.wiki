@@ -1,34 +1,21 @@
 # Game Overview
 
-DeltaPets is a creature raising browser game set in the world of Aliune.
+DeltaPets is a creature-raising browser game set in the world of Aliune.
 
-Players can hatch eggs, raise pets, care for them, build bonds, train skills, and explore locations.
+The creatures players hatch and raise are called **Kith**. Players care for their Kith, build teams, develop their abilities, explore Kithna, collect items, and take part in battles.
 
 ## Main Activities
 
-Players may be able to:
-
-- Hatch eggs
-- Raise pets
-- Care for pets
-- Build Bond
-- Train skills
+- Hatch eggs and meet new Kith
+- Care for Kith and build Bond
+- Organize a team and manage Storage
+- Explore Kithna
+- Develop Kith through stats, skills, traits, Relics, and Etchings
 - Battle enemies
-- Explore locations
-- Collect rewards
-- Learn about Aliune
+- Use inventory items and visit merchants
 
-## Current Alpha Focus
+## Current Status
 
-The current alpha focuses on the early player journey:
+DeltaPets is in Closed Alpha and is being stabilized for Open Alpha. Features may change while testing continues, and Open Alpha does not have a fixed release date.
 
-- Account creation
-- Intro flow
-- First egg
-- Hatchery
-- First pet
-- Pet care
-- Bond
-- Basic page testing
-
-More systems will be added over time.
+Start with [Getting Started](Getting-Started). Current testers should also read [Alpha Testing](Alpha-Testing).

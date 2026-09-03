@@ -1,38 +1,17 @@
 # Lore
 
-DeltaPets takes place in the world of Aliune.
+DeltaPets takes place in the world of Aliune. Kith, eggs, Kithna, the Aliune Signal, and Corruption are part of that world.
 
-Aliune is a growing world with pets, eggs, cities, hidden forces, and mysteries.
+## Spoilers and Unconfirmed Information
 
-## Known Lore Topics
+This page should contain only lore that has been confirmed for public release.
 
-- Aliune
-- Krithna City
-- The Aliune Signal
-- Corruption
-- Special eggs
-- Pet bonds
-- Evolution
+Do not add:
 
-## Spoiler Notice
+- Hidden story information
+- Rare outcomes that are meant to be discovered in the game
+- Guesses about the Aliune Signal or Corruption
+- Internal development notes
+- Planned lore that players have not been given permission to see
 
-Some story information may be hidden until it appears in the game.
-
-Please do not add major spoilers without permission.
-
-## Current Alpha Note
-
-Lore pages may grow over time as more parts of the world are added.
-
-If a lore detail is not confirmed yet, write:
-
-"Needs confirmation."
-
-## What to Report
-
-Report if:
-
-- A lore page is confusing
-- A location name is spelled wrong
-- Story text is hard to read
-- A page reveals information that should stay hidden
+For current player-facing information about Kithna and the Aliune Signal, see [Exploration and Kithna](Exploration-and-Kithna).

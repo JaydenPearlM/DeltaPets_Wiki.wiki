@@ -1,71 +1,55 @@
 # Terminology
 
-This page explains common words used in DeltaPets.
+This page explains established words used in DeltaPets. It does not define unconfirmed mechanics, values, or rewards.
 
-## Alpha
+## World and Creatures
 
-An early testing version of the game.
+**Aliune** — The world where DeltaPets takes place.
 
-## Bond
+**Kith** — The creatures players hatch and raise.
 
-The relationship between a player and their pet.
+**Kithna** — A main place players can explore in Aliune.
 
-## Care
+**Hatchling, Lowform, Highform, Legion, Mythical Legendary** — Names used for Kith stages.
 
-Actions that help a pet stay healthy and happy.
+**Voidborne** — An established DeltaPets element term.
 
-## Egg
+**Corruption** — A special condition that is separate from element.
 
-An item that can hatch into a pet.
+**Aliune Signal** — A world and exploration system shown in DeltaPets.
 
-## Element
+## Kith Systems
 
-A type connected to a pet, such as Fire, Water, or Light.
+**Bond** — The relationship between a player and their Kith.
 
-## Hatchery
+**Care** — Actions that help players look after a Kith.
 
-The place where eggs are stored and hatched.
+**Egg** — What a new Kith hatches from.
 
-## HP
+**Hatchery** — Where eggs can be placed and hatched.
 
-Health points.
+**Passive Trait** — A trait that can affect an individual Kith.
 
-HP shows how much damage a pet can take before being defeated.
+**Mutation Trait** — A separate special trait that may appear on a Kith.
 
-## MP
+**HP** — Health points.
 
-Mana points.
+**MP** — Mana points.
 
-MP may be used for skills.
+## Items and Progression
 
-## Passive Trait
+**Dots** — An established DeltaPets currency term.
 
-A special trait that can affect a pet.
+**Deltas** — An established DeltaPets term used by the game.
 
-## Mutation Trait
+**Relic** — An item used in Kith development and battle preparation.
 
-A special trait that may appear on some pets.
+**Relic Arte** — An Arte associated with a Relic.
 
-## Pet
+**Arte** — An individual ability in the Relic Arte system.
 
-A creature the player can raise.
+**Etching** — Part of the Relic system.
 
-## Skill
+**Skill** — An action a Kith can use.
 
-An action a pet may use.
-
-## Skill Tree
-
-A path of upgrades for a pet.
-
-## Corruption
-
-A special condition that is separate from element.
-
-## Aliune
-
-The world where DeltaPets takes place.
-
-## Aliune Signal
-
-A mysterious force or event that may affect the world.
+Trainer Talent Trees are not part of the current DeltaPets design.

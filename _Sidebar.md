@@ -4,50 +4,31 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
-- [Closed Alpha Guide](Closed-Alpha-Guide)
-- [Testing Checklist](Testing-Checklist)
-- [Known Bugs](Known-Bugs)
-- [Bug Report Template](Bug-Report-Template)
+- [Alpha Testing](Alpha-Testing)
+- [Bug Reporting](Bug-Reporting)
+- [FAQ](FAQ)
 
-## Game Basics
+## Kith and Care
+
+- [Kith](Kith)
+- [Eggs and Hatching](Eggs-and-Hatching)
+- [Team and Storage](Team-and-Storage)
+- [Care](Care)
+- [Elements](Elements)
+- [Pet Stats](Pet-Stats)
+- [Corruption](Corruption)
+
+## Explore and Progress
+
+- [Exploration and Kithna](Exploration-and-Kithna)
+- [Battles and Progression](Battles-and-Progression)
+- [Relics and Relic Artes](Relics-and-Relic-Artes)
+- [Inventory and Merchants](Inventory-and-Merchants)
+
+## Reference
 
 - [Game Overview](Game-Overview)
 - [Account and Login](Account-and-Login)
-- [First Egg and Intro](First-Egg-and-Intro)
-- [Hatchery](Hatchery)
-- [Eggs](Eggs)
-- [Pets](Pets)
-- [Elements](Elements)
-- [Pet Stats](Pet-Stats)
-
-## Raising Pets
-
-- [Care](Care)
-- [Bond](Bond)
-- [Evolution](Evolution)
-- [Passive Traits](Passive-Traits)
-- [Mutation Traits](Mutation-Traits)
-
-## Training and Battle
-
-- [Battle](Battle)
-- [Skills](Skills)
-- [Skill Trees](Skill-Trees)
-- [Armory](Armory)
-
-## World
-
-- [Locations](Locations)
-- [Krithna City](Krithna-City)
-- [Aliune Signal](Aliune-Signal)
-- [Corruption](Corruption)
 - [Lore](Lore)
-
-## Community
-
-- [Alpha Tester Rewards](Alpha-Tester-Rewards)
-- [Tester Notes](Tester-Notes)
-- [Wiki Editing Rules](Wiki-Editing-Rules)
-- [FAQ](FAQ)
-- [Roadmap](Roadmap)
 - [Terminology](Terminology)
+- [Wiki Editing Rules](Wiki-Editing-Rules)

@@ -2,31 +2,34 @@
 
 Welcome to the DeltaPets Wiki.
 
-DeltaPets is a browser game where players hatch eggs, raise pets, care for them, build bonds, train skills, and explore the world of Aliune.
+DeltaPets is a browser game where players hatch and raise creatures called **Kith**, care for them, build bonds, develop their abilities, and explore the world of Aliune.
 
-This wiki is for players, testers, parents, and anyone who wants to understand the game.
+DeltaPets is currently in **Closed Alpha** and is being stabilized for Open Alpha. Open Alpha does not have a fixed release date.
 
 ## Start Here
 
-- [Getting Started](Getting-Started)
-- [Closed Alpha Guide](Closed-Alpha-Guide)
-- [Testing Checklist](Testing-Checklist)
-- [Known Bugs](Known-Bugs)
-- [Pets](Pets)
-- [Eggs](Eggs)
-- [Bond](Bond)
+New players and testers should begin in the Discord `#getting-started` channel, then use these pages:
+
+1. [Getting Started](Getting-Started)
+2. [Alpha Testing](Alpha-Testing)
+3. [Bug Reporting](Bug-Reporting)
+4. [FAQ](FAQ)
+
+The Discord `#closed-alpha-testing` channel contains active testing instructions and coordination for current Alpha testers.
+
+## Learn the Game
+
+- [Kith](Kith)
+- [Eggs and Hatching](Eggs-and-Hatching)
+- [Team and Storage](Team-and-Storage)
 - [Care](Care)
-- [Battle](Battle)
-- [Locations](Locations)
+- [Exploration and Kithna](Exploration-and-Kithna)
+- [Battles and Progression](Battles-and-Progression)
+- [Relics and Relic Artes](Relics-and-Relic-Artes)
+- [Inventory and Merchants](Inventory-and-Merchants)
 
-## Current Status
+## Reporting Problems
 
-DeltaPets is in closed alpha testing.
+Submit bugs through the [official DeltaPets bug report form](https://forms.gle/Ha4JZsUPfacJsU8u8). Submitted reports are tracked internally in Trello.
 
-Some features may change as testing continues.
-
-## How Testers Can Help
-
-Testers can help by playing the game, reporting problems, and improving wiki pages when they have permission.
-
-Please keep edits clear, kind, and easy to understand.
+Discord is for discussion and coordination, not the main bug-tracking system.
